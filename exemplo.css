@@ -1,0 +1,12 @@
+.conteudo{
+    background-color: blueviolet;
+    display: flex; /*colocando display lado a lado*/
+    justify-content: center;
+    /* tipos de alinhamento para linha*/
+}
+
+.conteudo div{
+    margin: 10px;
+    padding: 10px;
+    background-color: aqua;
+}

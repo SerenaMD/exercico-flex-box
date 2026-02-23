@@ -1,0 +1,32 @@
+body{
+     background-color: #8d99ae;
+}
+
+.titulo{
+    text-align: center;
+}
+
+.imagem{
+    display: flex;
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+
+.imagem div{
+    margin: 10px;
+    padding: 10px;
+    background-color: #2b2d42;
+    border-radius: 25px;
+    transition: transform 0.2s ease;
+}
+
+.imagem div img{
+    width: 200px;
+}
+
+div:hover{
+    box-shadow:0 7px 10px #0d1b2a;
+    transform: scale(1.1);
+    transition: transform 0.2s ease;
+}
