@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&display=swap');
+
+
+body{
+    /*serve para tirar o scroll da tela*/
+    overflow: hidden; 
+    font-family: "Playwrite NZ Basic", cursive;
+    background-color: #e3d5ca;
+    color: #3a5a40;
+}
+
+.conteudo {
+    display: flex;
+}
+
+.imagem img {
+    width: 90vh;
+    border-radius: 20%;
+}
+
+
+.textos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 80vh;
+    font-size: 30px;
+}
+
+.paragrafo p{
+    line-height: 50px;
+}
+
+
+.icone img {
+    width: 100px;
+}
